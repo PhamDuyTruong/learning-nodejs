@@ -1,0 +1,17 @@
+{
+  "name": "fullstack-learn",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fullstack interview prep: Node.js, Express, Next.js, TypeScript - MVC backend",
+  "scripts": {
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build:backend": "cd backend && npm run build",
+    "build:frontend": "cd frontend && npm run build",
+    "db:push": "cd backend && npx prisma db push",
+    "db:studio": "cd backend && npx prisma studio"
+  },
+  "keywords": ["fullstack", "express", "nextjs", "typescript", "mvc"],
+  "author": "",
+  "license": "MIT"
+}

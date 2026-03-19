@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Environment (không commit secret)
+.env
+.env.local
+*.env.local
+
+# Build
+dist/
+.next/
+out/
+
+# Database file (SQLite)
+*.db
+*.db-journal
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+
+# Logs
+*.log
+npm-debug.log*
